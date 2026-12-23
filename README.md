@@ -1,5 +1,7 @@
 # Virtual Village の遊び方
 
+https://town-guide.vvil.jp/
+
 FiveM サーバー「Virtual Village」の、遊ぶ人向けマニュアルです。`public/index.html` の1ページだけの静的サイトで、ビルドは要りません。
 
 - 直すとき: `public/index.html` を編集して `main` に push すると、Cloudflare Pages が自動で公開します

@@ -78,6 +78,8 @@ td:first-child { font-weight: 700; white-space: nowrap; }
 .ladder div { display: grid; grid-template-columns: 12.5rem 1fr 3.4rem; align-items: center; gap: .8rem; font-size: .96rem; }
 .ladder i { height: 1.1rem; background: var(--brass); border-radius: 2px; }
 .ladder b { text-align: right; font-variant-numeric: tabular-nums; }
+.button { display: inline-block; padding: .7rem 1.5rem; background: var(--felt); color: var(--felt-ink); font-weight: 700; text-decoration: none; border-radius: 5px; }
+.button:hover { filter: brightness(1.12); }
 footer { padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .9rem; }
 .lead strong { color: var(--ink); }
 .warn { padding: .9rem 1.2rem; border-left: 4px solid var(--chip); background: var(--sheet); max-width: 42rem; }
@@ -94,7 +96,7 @@ dt { font-weight: 700; } dd { margin: .1rem 0 0; color: var(--soft); }
 <body>
 <div class="wrap">
 <nav aria-label="目次"><ol>
-	<li><a href="#rules">街のルール</a></li><li><a href="#start">最初にすること</a></li><li><a href="#keys">キーとコマンド</a></li>
+	<li><a href="#join">参加したい人へ</a></li><li><a href="#rules">街のルール</a></li><li><a href="#start">最初にすること</a></li><li><a href="#keys">キーとコマンド</a></li>
 	<li><a href="#jobs">仕事</a></li><li><a href="#kitchen">カジノの厨房</a></li><li><a href="#invest">物件と株</a></li>
 	<li><a href="#bet">賭ける</a></li><li><a href="#race">レース</a></li><li><a href="#loan">闇金</a></li>
 	<li><a href="#rank">順位と称号</a></li><li><a href="#help">困ったとき</a></li>
@@ -113,6 +115,18 @@ dt { font-weight: 700; } dd { margin: .1rem 0 0; color: var(--soft); }
 		</ul>
 	</div>
 </header>
+
+<section id="join">
+	<h2>参加したい人へ</h2>
+	<p>クローズドベータテストの参加者を募集しています。申し込みには、Discord のアカウントと、パソコン版の GTA5 が必要です。18歳以上の方が対象です。</p>
+	<ol>
+		<li>このページで、街のルールと遊び方を確かめます。</li>
+		<li>下のフォームから申し込みます。本名やメールアドレスは聞きません。</li>
+		<li>Discord で返事が届くのを待ちます。人数の都合で、お待ちいただくことや、お断りすることがあります。</li>
+	</ol>
+	<p><a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSd0Vnta46BneTjojQXKT662hXSTmHekkh7O8z9uAn7uMQ4Zrg/viewform">参加を申し込む（Google フォーム）</a></p>
+	<p>配信をしている人も、MOD を作ってみたい人も歓迎です。フォームで教えてください。</p>
+</section>
 
 <section id="rules">
 	<h2>街のルール</h2>

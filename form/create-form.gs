@@ -24,6 +24,10 @@ function createForm() {
   f.addMultipleChoiceItem().setTitle('マイク').setChoiceValues(['使える', '聞くだけ']).setRequired(true);
   f.addCheckboxItem().setTitle('遊べる時間').setChoiceValues(['平日の昼', '平日の夜', '土日の昼', '土日の夜', '深夜']);
   f.addTextItem().setTitle('だれの紹介ですか').setHelpText('いなければ空欄で大丈夫です');
+  f.addMultipleChoiceItem().setTitle('MOD を作ってみたいですか')
+    .setHelpText('このサーバーには、作った MOD を Web ページから投稿して入れられる仕組みがあります。AI を使って作るのも歓迎です。')
+    .setChoiceValues(['作りたい（作ったことがある）', '作ってみたい（はじめて）', '作らないけれど、アイデアは出したい', '遊ぶだけでいい']).setRequired(true);
+  f.addParagraphTextItem().setTitle('作ったことのあるもの・作ってみたいもの').setHelpText('MOD のほか、プログラム、3Dモデル、画像、音なども。なければ空欄で大丈夫です');
   const streamer = f.addMultipleChoiceItem().setTitle('配信活動をしていますか').setRequired(true);
 
   // 2ページ目: 配信する人だけ

@@ -81,3 +81,6 @@ dt { font-weight: 700; } dd { margin: .1rem 0 0; color: var(--soft); }
 .mods small { display: block; font-weight: 400; color: var(--soft); font-size: .85rem; overflow-wrap: anywhere; }
 #tune td:first-child { white-space: normal; min-width: 11rem; }
 #need td:first-child { white-space: nowrap; }
+.cmds { list-style: none; margin-top: .45rem; padding: 0; gap: .25rem; font-size: .92rem; color: var(--soft); }
+.cmds code { color: var(--ink); margin-right: .35rem; }
+[hidden] { display: none !important; }

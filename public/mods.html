@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>導入しているMOD - Virtual Village（FiveMサーバー）</title>
-<meta name="claude:search" content="FiveMサーバー Virtual Village に導入しているMODの一覧。仕事、カジノ、車、スマホ、暮らし、ルール、土台の7つに分けた表で、日本語の名前、できること、作者を載せている。">
-<meta name="description" content="FiveMサーバー「Virtual Village」に導入しているMODの一覧。できることと作者をまとめています。">
+<meta name="claude:search" content="FiveMサーバー Virtual Village に導入しているMODの一覧。仕事、カジノ、車、スマホ、暮らし、ルール、土台の7つに分けた表で、日本語の名前、できること、プレイヤーが使えるコマンド、作者を載せている。コマンドがあるものだけに絞るボタンがある。">
+<meta name="description" content="FiveMサーバー「Virtual Village」に導入しているMODの一覧。できること、コマンド、作者をまとめています。">
 <meta property="og:title" content="導入しているMOD - Virtual Village（FiveMサーバー）">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://town-guide.vvil.jp/mods">
@@ -23,7 +23,12 @@
 <header>
 	<h1>導入しているMOD</h1>
 	<p class="lead">Virtual Village で動いている MOD の一覧です。作ってくれたみなさん、ありがとうございます。</p>
-	<p>小さい文字は、MOD の本当の名前です。「Virtual Village」は、このサーバーのために作ったものです。人の作品には、日本語にしたり、値段をこの街に合わせたりしたものもあります。運営のための道具は載せていません。開発中なので、内容は変わることがあります。</p>
+	<p>小さい文字は、MOD の本当の名前です。「Virtual Village」は、このサーバーのために作ったものです。人の作品には、日本語にしたり、値段をこの街に合わせたりしたものもあります。運営のための道具と、管理者や警察などの職業だけが使うコマンドは載せていません。開発中なので、内容は変わることがあります。</p>
+	<p>コマンドは、<kbd>T</kbd> でチャットを開いて打ちます。「文」「数字」「ID」などの所は、中身を入れてください。ID は相手の番号です。</p>
+	<div class="pick" role="group" aria-label="表示をしぼる">
+		<button id="m-all" type="button" aria-pressed="true" data-show="all">すべて</button>
+		<button id="m-cmd" type="button" aria-pressed="false" data-show="cmd">コマンドがあるものだけ</button>
+	</div>
 </header>
 
 <section id="work">
@@ -32,21 +37,21 @@
 	<div class="scroll"><table class="mods">
 		<thead><tr><th>名前</th><th>できること</th><th>作者</th></tr></thead>
 		<tbody>
-			<tr><td>自転車配達<small>vvil_delivery</small></td><td>新聞や食べ物を自転車で届ける。ランクと実績つき</td><td><a href="https://github.com/YabusameR/vvil_delivery">Virtual Village</a></td></tr>
-			<tr><td>タクシー<small>vvil_taxi</small></td><td>メーターを動かしてお客さんを乗せる。評価やチップもある</td><td><a href="https://github.com/YabusameR/vvil_taxi">Virtual Village</a></td></tr>
+			<tr><td>自転車配達<small>vvil_delivery</small></td><td>新聞や食べ物を自転車で届ける。ランクと実績つき<ul class="cmds"><li><code>/delivery</code> 受付に目印を付ける。仕事中は終わりにする</li></ul></td><td><a href="https://github.com/YabusameR/vvil_delivery">Virtual Village</a></td></tr>
+			<tr><td>タクシー<small>vvil_taxi</small></td><td>メーターを動かしてお客さんを乗せる。評価やチップもある<ul class="cmds"><li><code>/taxi</code> タクシーの仕事のメニュー</li></ul></td><td><a href="https://github.com/YabusameR/vvil_taxi">Virtual Village</a></td></tr>
 			<tr><td>釣り<small>Rup-Fishing</small></td><td>海や湖で魚を釣って売る</td><td>ruptz</td></tr>
 			<tr><td>採掘<small>lation_mining</small></td><td>鉱石を掘り、精錬して売る。レベルで掘れる物が増える</td><td><a href="https://github.com/IamLation/lation_mining">iamlation</a></td></tr>
 			<tr><td>宝探し<small>vvil_treasure</small></td><td>金属探知機で、砂浜や野原に埋まった物を掘り出す</td><td><a href="https://github.com/YabusameR/vvil_treasure">Virtual Village</a></td></tr>
-			<tr><td>狩り<small>ft_hunting</small></td><td>免許を取り、獲物を追って解体し、肉屋に売る</td><td>FiveTown</td></tr>
-			<tr><td>農業・酪農<small>ft_farm</small></td><td>野菜、果物、牛乳を育てて農協に出荷する</td><td>FiveTown</td></tr>
+			<tr><td>狩り<small>ft_hunting</small></td><td>免許を取り、獲物を追って解体し、肉屋に売る<ul class="cmds"><li><code>/手帳</code> 狩猟手帳を開く。/hunt でも同じ</li><li><code>/huntguide</code> 進め方</li><li><code>/猟友会</code> 猟友会までの道案内</li><li><code>/狩場</code> 狩りができる場所までの道案内</li><li><code>/肉屋</code> 獲物を売る店までの道案内</li><li><code>/班</code> 一緒に狩る人のメニュー</li></ul></td><td>FiveTown</td></tr>
+			<tr><td>農業・酪農<small>ft_farm</small></td><td>野菜、果物、牛乳を育てて農協に出荷する<ul class="cmds"><li><code>/farmguide</code> 進め方</li></ul></td><td>FiveTown</td></tr>
 			<tr><td>養鶏<small>ft_henhouse</small></td><td>ニワトリの世話をして、時間でたまる卵を集める</td><td>FiveTown</td></tr>
 			<tr><td>いろいろな仕事<small>qbx_truckerjob、qbx_towjob、qbx_garbagejob、qbx_busjob、qbx_diving ほか</small></td><td>トラック、レッカー、ごみ収集、バス、潜水、リサイクル、スクラップ、ぶどう園、質屋など</td><td><a href="https://github.com/Qbox-project">Qbox</a></td></tr>
 			<tr><td>カジノの厨房と料理人<small>vvil_casinobar</small></td><td>食材を高く買い取り、料理を作って納品できるバー</td><td><a href="https://github.com/YabusameR/vvil_casinobar">Virtual Village</a></td></tr>
-			<tr><td>物件オーナー<small>vvil_property</small></td><td>街の店を買って売上を受け取る。ほかの人の物件は買収できる</td><td><a href="https://github.com/YabusameR/vvil_property">Virtual Village</a></td></tr>
-			<tr><td>株<small>vvil_stock</small></td><td>街の会社の株を、スマホで売り買いする</td><td><a href="https://github.com/YabusameR/vvil_stock">Virtual Village</a></td></tr>
+			<tr><td>物件オーナー<small>vvil_property</small></td><td>街の店を買って売上を受け取る。ほかの人の物件は買収できる<ul class="cmds"><li><code>/property</code> 物件の一覧</li></ul></td><td><a href="https://github.com/YabusameR/vvil_property">Virtual Village</a></td></tr>
+			<tr><td>株<small>vvil_stock</small></td><td>街の会社の株を、スマホで売り買いする<ul class="cmds"><li><code>/stocks</code> 株の画面を開く</li></ul></td><td><a href="https://github.com/YabusameR/vvil_stock">Virtual Village</a></td></tr>
 			<tr><td>マーケットボード<small>ft_marketboard</small></td><td>プレイヤー同士で物を売り買いする市場</td><td>FiveTown</td></tr>
 			<tr><td>自動販売機<small>ft_vending</small></td><td>飲み物や食べ物を買える機械</td><td>FiveTown</td></tr>
-			<tr><td>請求書<small>vvil_billing</small></td><td>仕事の代金を、スマホで請求する</td><td><a href="https://github.com/YabusameR/vvil_billing">Virtual Village</a></td></tr>
+			<tr><td>請求書<small>vvil_billing</small></td><td>仕事の代金を、スマホで請求する<ul class="cmds"><li><code>/bill</code> 近くの人に請求書を送る</li></ul></td><td><a href="https://github.com/YabusameR/vvil_billing">Virtual Village</a></td></tr>
 		</tbody>
 	</table></div>
 </section>
@@ -56,8 +61,8 @@
 	<div class="scroll"><table class="mods">
 		<thead><tr><th>名前</th><th>できること</th><th>作者</th></tr></thead>
 		<tbody>
-			<tr><td>カジノ<small>gg_casino</small></td><td>スロット、カード、ルーレット、ポーカー、賞品ホイール</td><td>GG Studio</td></tr>
-			<tr><td>カジノ（もう1つの台）<small>shattered_casino</small></td><td>テーブルゲーム、スロット、ラッキーホイール</td><td>Edvin</td></tr>
+			<tr><td>カジノ<small>gg_casino</small></td><td>スロット、カード、ルーレット、ポーカー、賞品ホイール<ul class="cmds"><li><code>/casinovolume 数字</code> 台の音の大きさを変える（0〜100）</li></ul></td><td>GG Studio</td></tr>
+			<tr><td>カジノ（もう1つの台）<small>shattered_casino</small></td><td>テーブルゲーム、スロット、ラッキーホイール<ul class="cmds"><li><code>/casinohud</code> カジノの画面表示を出す・消す</li></ul></td><td>Edvin</td></tr>
 			<tr><td>AVIATOR<small>aviator</small></td><td>上がり続ける倍率を見て、落ちる前に降りるゲーム</td><td>荒北澤央</td></tr>
 			<tr><td>CYBER HI-LO<small>fivemhilo</small></td><td>次が上か下かを当てるゲーム</td><td>荒北澤央</td></tr>
 			<tr><td>CHUCK-A-LUCK<small>chuckaluck</small></td><td>3つのサイコロの目に賭けるゲーム</td><td>荒北澤央</td></tr>
@@ -67,9 +72,9 @@
 			<tr><td>競馬<small>vvil_keiba</small></td><td>窓口やスマホで馬券を買い、大画面でレースの情報を見る</td><td><a href="https://github.com/YabusameR/vvil_keiba">Virtual Village</a></td></tr>
 			<tr><td>ボートレース<small>ft_boatrace</small></td><td>自動で走るボートの順位に賭ける</td><td>FiveTown</td></tr>
 			<tr><td>競輪<small>ft_keirin</small></td><td>自動で走る自転車の順位に賭ける</td><td>FiveTown</td></tr>
-			<tr><td>カードバトル<small>ft_cardgame</small></td><td>カードを集めて戦う</td><td>FiveTown</td></tr>
+			<tr><td>カードバトル<small>ft_cardgame</small></td><td>カードを集めて戦う<ul class="cmds"><li><code>/ftcards</code> カードの画面を開く</li></ul></td><td>FiveTown</td></tr>
 			<tr><td>車両ガチャ<small>ft_vehgacha</small></td><td>お金を払うと、ランダムな車が出る</td><td>FiveTown</td></tr>
-			<tr><td>闇金と地下労働<small>vvil_loan</small></td><td>高い利息でお金を借りられる。返せないと地下で働く</td><td><a href="https://github.com/YabusameR/vvil_loan">Virtual Village</a></td></tr>
+			<tr><td>闇金と地下労働<small>vvil_loan</small></td><td>高い利息でお金を借りられる。返せないと地下で働く<ul class="cmds"><li><code>/debt</code> 借金を確かめる</li></ul></td><td><a href="https://github.com/YabusameR/vvil_loan">Virtual Village</a></td></tr>
 			<tr><td>カジノの建物<small>casinoexterior、casinointerior</small></td><td>歩いて入れるダイヤモンドカジノの建物（The Diamond Casino Enterable MLO）</td><td><a href="https://forum.cfx.re/t/the-diamond-casino-enterable-mlo/832067">K4MB1（MrBrown1999）</a>、外観の協力 Smallo</td></tr>
 			<tr><td>ピアカジノ・ビーチ<small>lions_piercasino</small></td><td>桟橋にあるカジノの建物</td><td>LionsMapping</td></tr>
 			<tr><td>ドルシラズ<small>pizza_int</small></td><td>地下に賭場のあるイタリア料理店の建物</td><td>matus77</td></tr>
@@ -82,13 +87,14 @@
 	<div class="scroll"><table class="mods">
 		<thead><tr><th>名前</th><th>できること</th><th>作者</th></tr></thead>
 		<tbody>
-			<tr><td>レース<small>vvil_race</small></td><td>タイムアタック、参加費を出し合う対戦、観客の賭け</td><td><a href="https://github.com/YabusameR/vvil_race">Virtual Village</a></td></tr>
-			<tr><td>ハンドルコントローラー対応<small>vvil_wheel</small></td><td>ハンコンとペダルで運転できる。<a href="wheel.html">使い方とアプリのダウンロード</a></td><td><a href="https://github.com/YabusameR/vvil_wheel">Virtual Village</a></td></tr>
+			<tr><td>レース<small>vvil_race</small></td><td>タイムアタック、参加費を出し合う対戦、観客の賭け<ul class="cmds"><li><code>/race</code> コースの一覧、記録、参加、賭け</li><li><code>/racequit</code> 走るのをやめる</li></ul></td><td><a href="https://github.com/YabusameR/vvil_race">Virtual Village</a></td></tr>
+			<tr><td>目的地までの賭けレース<small>qbx_streetraces</small></td><td>地図の目印をゴールにして、参加費を出し合う簡単なレース<ul class="cmds"><li><code>/createrace 金額</code> レースを開く</li><li><code>/startrace</code> スタートする</li><li><code>/stoprace</code> 開いたレースをやめる</li><li><code>/quitrace</code> 抜ける。参加費は戻らない</li></ul></td><td><a href="https://github.com/Qbox-project/qbx_streetraces">Qbox</a></td></tr>
+			<tr><td>ハンドルコントローラー対応<small>vvil_wheel</small></td><td>ハンコンとペダルで運転できる。<a href="wheel.html">使い方とアプリのダウンロード</a><ul class="cmds"><li><code>/wheel</code> ハンコンの設定</li></ul></td><td><a href="https://github.com/YabusameR/vvil_wheel">Virtual Village</a></td></tr>
 			<tr><td>走行距離計<small>jg-vehiclemileage</small></td><td>車ごとに走った距離を記録して表示する</td><td>JG Scripts</td></tr>
-			<tr><td>立体の道案内<small>kn_gps3d</small></td><td>目的地までの道を、道路の上に線で出す</td><td>Kanayu_u</td></tr>
+			<tr><td>立体の道案内<small>kn_gps3d</small></td><td>目的地までの道を、道路の上に線で出す<ul class="cmds"><li><code>/gps3d</code> 立体の道案内を出す・消す</li><li><code>/gpsedit</code> 見た目の設定</li></ul></td><td>Kanayu_u</td></tr>
 			<tr><td>速度カメラ<small>vvil_speedcam</small></td><td>速度を出しすぎると写真を撮られる。罰金はなし</td><td><a href="https://github.com/YabusameR/vvil_speedcam">Virtual Village</a></td></tr>
-			<tr><td>車の店、ガレージ、改造、鍵など<small>qbx_vehicleshop、qbx_garages、qbx_customs、qbx_vehiclekeys、qbx_carwash、qbx_seatbelt ほか</small></td><td>車を買う、しまう、直す、洗う、改造する</td><td><a href="https://github.com/Qbox-project">Qbox</a></td></tr>
-			<tr><td>個人ガレージ<small>vvil_privategarage</small></td><td>不動産屋から買い、鍵を友だちと共有できる</td><td><a href="https://github.com/YabusameR/vvil_privategarage">Virtual Village</a></td></tr>
+			<tr><td>車の店、ガレージ、改造、鍵など<small>qbx_vehicleshop、qbx_garages、qbx_customs、qbx_vehiclekeys、qbx_carwash、qbx_seatbelt ほか</small></td><td>車を買う、しまう、直す、洗う、改造する<ul class="cmds"><li><code>/transfervehicle ID 金額</code> 乗っている車を、近くの人に譲る・売る</li><li><code>/togglevehradio</code> 車のラジオを切る・つける</li></ul></td><td><a href="https://github.com/Qbox-project">Qbox</a></td></tr>
+			<tr><td>個人ガレージ<small>vvil_privategarage</small></td><td>不動産屋から買い、鍵を友だちと共有できる<ul class="cmds"><li><code>/privategarage</code> 個人ガレージの一覧と、鍵の管理</li></ul></td><td><a href="https://github.com/YabusameR/vvil_privategarage">Virtual Village</a></td></tr>
 			<tr><td>給油<small>ox_fuel</small></td><td>ガソリンスタンドで給油する</td><td><a href="https://github.com/overextended/ox_fuel">Overextended</a></td></tr>
 			<tr><td>車の壊れ方<small>vehiclehandler</small></td><td>ぶつかったときの壊れ方を細かくする</td><td><a href="https://github.com/QuantumMalice/vehiclehandler">QuantumMalice</a></td></tr>
 		</tbody>
@@ -100,18 +106,18 @@
 	<div class="scroll"><table class="mods">
 		<thead><tr><th>名前</th><th>できること</th><th>作者</th></tr></thead>
 		<tbody>
-			<tr><td>スマホ<small>sky_phone</small></td><td>連絡先、銀行、ガレージなどのアプリが入った電話</td><td>Sky-Systems</td></tr>
-			<tr><td>街のニュース<small>vvil_news</small></td><td>住民が記事を書けるスマホアプリ</td><td><a href="https://github.com/YabusameR/vvil_news">Virtual Village</a></td></tr>
-			<tr><td>メニュー表<small>vvil_menuboard</small></td><td>店や職業の料金表を見られるスマホアプリ</td><td><a href="https://github.com/YabusameR/vvil_menuboard">Virtual Village</a></td></tr>
-			<tr><td>ボイスチャット<small>pma-voice</small></td><td>近くの人と声で話す</td><td>AvarianKnight</td></tr>
-			<tr><td>声の範囲の表示<small>vvil_voicerange</small></td><td>声の届く範囲を、足元に輪で出す</td><td><a href="https://github.com/YabusameR/vvil_voicerange">Virtual Village</a></td></tr>
-			<tr><td>無線機<small>mm_radio</small></td><td>離れた人と話せる無線</td><td><a href="https://github.com/SOH69/mm_radio">Master Mind</a></td></tr>
+			<tr><td>スマホ<small>sky_phone</small></td><td>連絡先、銀行、ガレージなどのアプリが入った電話<ul class="cmds"><li><code>/phone</code> スマホを開く。M キーと同じ</li></ul></td><td>Sky-Systems</td></tr>
+			<tr><td>街のニュース<small>vvil_news</small></td><td>住民が記事を書けるスマホアプリ<ul class="cmds"><li><code>/citynews</code> ニュースを開く</li></ul></td><td><a href="https://github.com/YabusameR/vvil_news">Virtual Village</a></td></tr>
+			<tr><td>メニュー表<small>vvil_menuboard</small></td><td>店や職業の料金表を見られるスマホアプリ<ul class="cmds"><li><code>/menuboard</code> メニュー表を開く</li></ul></td><td><a href="https://github.com/YabusameR/vvil_menuboard">Virtual Village</a></td></tr>
+			<tr><td>ボイスチャット<small>pma-voice</small></td><td>近くの人と声で話す<ul class="cmds"><li><code>/cycleproximity</code> 声の届く範囲を切り替える</li><li><code>/vol 数字</code> 無線と電話の音の大きさを変える（1〜100）</li></ul></td><td>AvarianKnight</td></tr>
+			<tr><td>声の範囲の表示<small>vvil_voicerange</small></td><td>声の届く範囲を、足元に輪で出す<ul class="cmds"><li><code>/voicerange</code> 今の範囲を出す</li></ul></td><td><a href="https://github.com/YabusameR/vvil_voicerange">Virtual Village</a></td></tr>
+			<tr><td>無線機<small>mm_radio</small></td><td>離れた人と話せる無線<ul class="cmds"><li><code>/radio</code> 無線の画面を開く</li></ul></td><td><a href="https://github.com/SOH69/mm_radio">Master Mind</a></td></tr>
 			<tr><td>ボイスレコーダー<small>ft_voicerecorder</small></td><td>声を録音して、再生したり渡したりできる</td><td>FiveTown</td></tr>
-			<tr><td>動作の表示<small>ft_me</small></td><td>/me で、していることを頭の上に文字で出す</td><td>FiveTown</td></tr>
-			<tr><td>受信BOX<small>ft_inbox</small></td><td>運営からのお知らせや贈り物を受け取る</td><td>FiveTown</td></tr>
-			<tr><td>マップ番号<small>ft_postal</small></td><td>場所の番号を出し、/map で目印を立てる</td><td>FiveTown</td></tr>
+			<tr><td>動作の表示<small>ft_me</small></td><td>/me で、していることを頭の上に文字で出す<ul class="cmds"><li><code>/me 文</code> していることを頭の上に出す</li></ul></td><td>FiveTown</td></tr>
+			<tr><td>受信BOX<small>ft_inbox</small></td><td>運営からのお知らせや贈り物を受け取る<ul class="cmds"><li><code>/inbox</code> 受信BOXを開く</li></ul></td><td>FiveTown</td></tr>
+			<tr><td>マップ番号<small>ft_postal</small></td><td>場所の番号を出し、/map で目印を立てる<ul class="cmds"><li><code>/map 番号</code> その場所に目印を立てる。番号なしで消す</li></ul></td><td>FiveTown</td></tr>
 			<tr><td>ポスター<small>ft_poster</small></td><td>店の人が、壁にポスターを貼れる</td><td>FiveTown</td></tr>
-			<tr><td>会議<small>ft_meeting</small></td><td>議題を出して、挙手や投票で決める</td><td>FiveTown</td></tr>
+			<tr><td>会議<small>ft_meeting</small></td><td>議題を出して、挙手や投票で決める<ul class="cmds"><li><code>/kaigi</code> 会議の画面を開く。会議が開かれている間だけ</li></ul></td><td>FiveTown</td></tr>
 		</tbody>
 	</table></div>
 </section>
@@ -121,20 +127,20 @@
 	<div class="scroll"><table class="mods">
 		<thead><tr><th>名前</th><th>できること</th><th>作者</th></tr></thead>
 		<tbody>
-			<tr><td>初心者クエスト<small>ft_tutorial</small></td><td>操作と街の場所を、順番に覚えられる</td><td>FiveTown</td></tr>
-			<tr><td>ランクと報酬<small>ft_rewards</small></td><td>ログインボーナス、毎日の目標、レベル</td><td>FiveTown</td></tr>
+			<tr><td>初心者クエスト<small>ft_tutorial</small></td><td>操作と街の場所を、順番に覚えられる<ul class="cmds"><li><code>/guide</code> クエストを開く。F5 キーと同じ</li></ul></td><td>FiveTown</td></tr>
+			<tr><td>ランクと報酬<small>ft_rewards</small></td><td>ログインボーナス、毎日の目標、レベル<ul class="cmds"><li><code>/rewards</code> ランクと報酬の画面を開く</li><li><code>/tracker</code> 進めている目標を、画面の横に出す・消す</li></ul></td><td>FiveTown</td></tr>
 			<tr><td>軍資金<small>vvil_welcome</small></td><td>はじめての人に、お金とスマホを渡す</td><td><a href="https://github.com/YabusameR/vvil_welcome">Virtual Village</a></td></tr>
 			<tr><td>送迎バス<small>vvil_shuttle</small></td><td>停留所から、カジノや競馬場へ運んでくれる</td><td><a href="https://github.com/YabusameR/vvil_shuttle">Virtual Village</a></td></tr>
-			<tr><td>ジム<small>ft_gym</small></td><td>体を鍛えて能力を上げる</td><td>FiveTown</td></tr>
-			<tr><td>サウナと温泉<small>ft_spa</small></td><td>サウナ、温泉、プールでくつろぐ</td><td>FiveTown</td></tr>
-			<tr><td>ペット<small>ap_pet</small></td><td>動物を飼って連れて歩く</td><td>AP Code</td></tr>
-			<tr><td>音楽<small>zyrnex_music</small></td><td>車や持ち運べるスピーカーで音楽を流す</td><td><a href="https://github.com/lucasm6195/zyrnex_music">Lucas M.</a></td></tr>
-			<tr><td>見た目と服<small>illenium-appearance</small></td><td>顔、髪型、服を変える</td><td><a href="https://github.com/iLLeniumStudios/illenium-appearance">snakewiz、iLLeniumStudios</a></td></tr>
-			<tr><td>エモート<small>scully_emotemenu</small></td><td>ダンスやポーズなどの動き</td><td><a href="https://github.com/Scullyy/scully_emotemenu">Scully</a></td></tr>
-			<tr><td>AIの救急隊員<small>gldnrmz-aidoc</small></td><td>救急の人がいないとき、倒れた人を助ける</td><td>GLDNRMZ、HHFW、Sanriku、amrclake</td></tr>
+			<tr><td>ジム<small>ft_gym</small></td><td>体を鍛えて能力を上げる<ul class="cmds"><li><code>/mystats</code> 自分の能力を見る</li><li><code>/gymranking</code> ジムのランキング</li><li><code>/pushups</code> 腕立て伏せ</li><li><code>/situps</code> 腹筋</li><li><code>/yoga</code> ヨガ</li></ul></td><td>FiveTown</td></tr>
+			<tr><td>サウナと温泉<small>ft_spa</small></td><td>サウナ、温泉、プールでくつろぐ<ul class="cmds"><li><code>/spasound</code> 環境音を出す・消す</li><li><code>/spavolume 数字</code> 環境音の大きさを変える</li></ul></td><td>FiveTown</td></tr>
+			<tr><td>ペット<small>ap_pet</small></td><td>動物を飼って連れて歩く<ul class="cmds"><li><code>/pet</code> ペットのメニュー</li></ul></td><td>AP Code</td></tr>
+			<tr><td>音楽<small>zyrnex_music</small></td><td>車や持ち運べるスピーカーで音楽を流す<ul class="cmds"><li><code>/carradio</code> 車の音楽プレーヤーを開く</li></ul></td><td><a href="https://github.com/lucasm6195/zyrnex_music">Lucas M.</a></td></tr>
+			<tr><td>見た目と服<small>illenium-appearance</small></td><td>顔、髪型、服を変える<ul class="cmds"><li><code>/reloadskin</code> 見た目がおかしくなったときに読み直す</li><li><code>/clearstuckprops</code> 体に付いたままの物を消す</li></ul></td><td><a href="https://github.com/iLLeniumStudios/illenium-appearance">snakewiz、iLLeniumStudios</a></td></tr>
+			<tr><td>エモート<small>scully_emotemenu</small></td><td>ダンスやポーズなどの動き<ul class="cmds"><li><code>/em</code> エモートの一覧</li><li><code>/e 名前</code> エモートをする。やめるのは X キー</li><li><code>/w 名前</code> 歩き方を変える</li><li><code>/f 名前</code> 表情を変える</li></ul></td><td><a href="https://github.com/Scullyy/scully_emotemenu">Scully</a></td></tr>
+			<tr><td>AIの救急隊員<small>gldnrmz-aidoc</small></td><td>救急の人がいないとき、倒れた人を助ける<ul class="cmds"><li><code>/help</code> AIの救急隊員を呼ぶ。倒れているときだけ</li></ul></td><td>GLDNRMZ、HHFW、Sanriku、amrclake</td></tr>
 			<tr><td>屋外ビジョン<small>vvil_vision</small></td><td>街の大きな画面に映像を流す</td><td><a href="https://github.com/YabusameR/vvil_vision">Virtual Village</a></td></tr>
 			<tr><td>病院の建物<small>pillbox</small></td><td>ピルボックス病院の内装</td><td>lorenc</td></tr>
-			<tr><td>暮らしのいろいろ<small>qbx_properties、qbx_ambulancejob、qbx_cityhall、qbx_fireworks、qbx_binoculars ほか</small></td><td>住まい、救急、市役所、花火、双眼鏡など</td><td><a href="https://github.com/Qbox-project">Qbox</a></td></tr>
+			<tr><td>暮らしのいろいろ<small>qbx_properties、qbx_ambulancejob、qbx_cityhall、qbx_fireworks、qbx_binoculars ほか</small></td><td>住まい、救急、市役所、花火、双眼鏡など<ul class="cmds"><li><code>/911e 文</code> 救急に知らせる</li><li><code>/911p 文</code> 警察に知らせる</li><li><code>/getintrunk</code> 車のトランクに入る</li><li><code>/resethud</code> 画面の表示を直す</li></ul></td><td><a href="https://github.com/Qbox-project">Qbox</a></td></tr>
 		</tbody>
 	</table></div>
 </section>
@@ -145,11 +151,11 @@
 		<thead><tr><th>名前</th><th>できること</th><th>作者</th></tr></thead>
 		<tbody>
 			<tr><td>攻撃の禁止<small>ft_passive</small></td><td>ほかの人を攻撃することも、されることもないようにする</td><td>mqkt</td></tr>
-			<tr><td>安全地帯<small>vvil_safezone</small></td><td>戦いもダメージもない場所を作る</td><td><a href="https://github.com/YabusameR/vvil_safezone">Virtual Village</a></td></tr>
-			<tr><td>1日の上限<small>vvil_dailycap</small></td><td>仕事ごとの今日の稼ぎと、残りを見られる</td><td><a href="https://github.com/YabusameR/vvil_dailycap">Virtual Village</a></td></tr>
-			<tr><td>順位と称号<small>vvil_casinorank</small></td><td>ランキングボード、右上の順位、毎月の支給</td><td><a href="https://github.com/YabusameR/vvil_casinorank">Virtual Village</a></td></tr>
-			<tr><td>名前の表示<small>vvil_nametag</small></td><td>頭の上にキャラクターの名前と称号を出す</td><td><a href="https://github.com/YabusameR/vvil_nametag">Virtual Village</a></td></tr>
-			<tr><td>配信中モード<small>vvil_streamer</small></td><td>配信に向かない場所や音を避けられる</td><td><a href="https://github.com/YabusameR/vvil_streamer">Virtual Village</a></td></tr>
+			<tr><td>安全地帯<small>vvil_safezone</small></td><td>戦いもダメージもない場所を作る<ul class="cmds"><li><code>/zoneban</code> 店を管理する人が、出入り禁止を決める</li></ul></td><td><a href="https://github.com/YabusameR/vvil_safezone">Virtual Village</a></td></tr>
+			<tr><td>1日の上限<small>vvil_dailycap</small></td><td>仕事ごとの今日の稼ぎと、残りを見られる<ul class="cmds"><li><code>/today</code> 仕事の一覧と、今日の稼ぎ。F6 キーと同じ</li></ul></td><td><a href="https://github.com/YabusameR/vvil_dailycap">Virtual Village</a></td></tr>
+			<tr><td>順位と称号<small>vvil_casinorank</small></td><td>ランキングボード、右上の順位、毎月の支給<ul class="cmds"><li><code>/title</code> 称号を付ける・外す</li><li><code>/rankhud</code> 右上の順位を出す・消す</li></ul></td><td><a href="https://github.com/YabusameR/vvil_casinorank">Virtual Village</a></td></tr>
+			<tr><td>名前の表示<small>vvil_nametag</small></td><td>頭の上にキャラクターの名前と称号を出す<ul class="cmds"><li><code>/names</code> 全員の名前を出す・消す</li><li><code>/myname</code> 自分の名前を出す・消す</li></ul></td><td><a href="https://github.com/YabusameR/vvil_nametag">Virtual Village</a></td></tr>
+			<tr><td>配信中モード<small>vvil_streamer</small></td><td>配信に向かない場所や音を避けられる<ul class="cmds"><li><code>/streamer</code> 配信中モードのオン・オフ</li></ul></td><td><a href="https://github.com/YabusameR/vvil_streamer">Virtual Village</a></td></tr>
 			<tr><td>人と車の量<small>vvil_world</small></td><td>街の歩行者や車の多さを調整する</td><td><a href="https://github.com/YabusameR/vvil_world">Virtual Village</a></td></tr>
 		</tbody>
 	</table></div>
@@ -161,14 +167,14 @@
 	<div class="scroll"><table class="mods">
 		<thead><tr><th>名前</th><th>できること</th><th>作者</th></tr></thead>
 		<tbody>
-			<tr><td>サーバーの基本の仕組み<small>qbx_core</small></td><td>キャラクター、お金、職業などの管理</td><td><a href="https://github.com/Qbox-project/qbx_core">Qbox</a></td></tr>
-			<tr><td>持ち物・調べる・画面の部品<small>ox_inventory、ox_target、ox_lib、ox_doorlock、oxmysql</small></td><td>持ち物、物や人を調べる操作、メニュー、扉の鍵、データの保存</td><td><a href="https://github.com/overextended">Overextended</a></td></tr>
-			<tr><td>銀行<small>Renewed-Banking</small></td><td>口座の出し入れと送金</td><td>Renewed Scripts</td></tr>
+			<tr><td>サーバーの基本の仕組み<small>qbx_core</small></td><td>キャラクター、お金、職業などの管理<ul class="cmds"><li><code>/id</code> 自分の番号を見る</li><li><code>/job</code> 自分の職業を見る</li><li><code>/ooc 文</code> 役を離れて、近くの人に文字で話す</li><li><code>/report 文</code> 運営に知らせる</li></ul></td><td><a href="https://github.com/Qbox-project/qbx_core">Qbox</a></td></tr>
+			<tr><td>持ち物・調べる・画面の部品<small>ox_inventory、ox_target、ox_lib、ox_doorlock、oxmysql</small></td><td>持ち物、物や人を調べる操作、メニュー、扉の鍵、データの保存<ul class="cmds"><li><code>/sort</code> 持ち物を並べ替える</li><li><code>/sortmenu</code> 並べ替えの設定</li></ul></td><td><a href="https://github.com/overextended">Overextended</a></td></tr>
+			<tr><td>銀行<small>Renewed-Banking</small></td><td>口座の出し入れと送金<ul class="cmds"><li><code>/givecash ID 金額</code> 近くの人に現金を渡す</li><li><code>/bank</code> 銀行の残高を見る</li></ul></td><td>Renewed Scripts</td></tr>
 			<tr><td>天気と時刻<small>Renewed-Weathersync</small></td><td>全員の天気と時刻をそろえる</td><td>Renewed Scripts</td></tr>
 			<tr><td>建物の内装<small>bob74_ipl</small></td><td>GTA5 の建物の中に入れるようにする</td><td>Bob_74</td></tr>
 			<tr><td>日本語の文字<small>nb_jpfont</small></td><td>ゲームの画面に日本語を出す</td><td><a href="https://github.com/inoue-773/NB_JpFontFiveM">NickyBoy</a></td></tr>
 			<tr><td>読み込み画面<small>loadscreen</small></td><td>サーバーに入るときの画面</td><td><a href="https://github.com/D4isDAVID/loadscreen">David Malchin</a></td></tr>
-			<tr><td>音とMODの橋渡し<small>xsound、mana_audio、community_bridge</small></td><td>音を鳴らす、MOD 同士をつなぐ</td><td>それぞれの作者</td></tr>
+			<tr><td>音とMODの橋渡し<small>xsound、mana_audio、community_bridge</small></td><td>音を鳴らす、MOD 同士をつなぐ<ul class="cmds"><li><code>/streamermode</code> 流れている音楽を、自分だけ止める・戻す</li></ul></td><td>それぞれの作者</td></tr>
 		</tbody>
 	</table></div>
 </section>
@@ -179,5 +185,17 @@
 </footer>
 </main>
 </div>
+<script>
+const buttons = document.querySelectorAll(".pick button");
+buttons.forEach((b) => b.addEventListener("click", () => {
+	buttons.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+	const all = b.dataset.show === "all";
+	document.querySelectorAll("main section").forEach((sec) => {
+		const rows = [...sec.querySelectorAll("tbody tr")];
+		rows.forEach((r) => { r.hidden = !all && !r.querySelector(".cmds"); });
+		sec.hidden = rows.every((r) => r.hidden);
+	});
+}));
+</script>
 </body>
 </html>

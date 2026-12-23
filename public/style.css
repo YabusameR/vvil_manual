@@ -79,3 +79,5 @@ dt { font-weight: 700; } dd { margin: .1rem 0 0; color: var(--soft); }
 .mods td:nth-child(2) { min-width: 17rem; }
 .mods td:last-child { color: var(--soft); min-width: 8.5rem; }
 .mods small { display: block; font-weight: 400; color: var(--soft); font-size: .85rem; overflow-wrap: anywhere; }
+#tune td:first-child { white-space: normal; min-width: 11rem; }
+#need td:first-child { white-space: nowrap; }

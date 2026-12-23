@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ハンコンで運転する - Virtual Village（FiveMサーバー）</title>
+<meta name="claude:search" content="FiveMサーバー Virtual Village で、ハンドルコントローラーを使って運転するための手引き。ゲーム内の設定、手ごたえを出すWindowsアプリのダウンロードと使い方、調整、困ったときの対処をまとめている。">
+<meta name="description" content="FiveMサーバー「Virtual Village」でハンコンを使う方法。ゲーム内の設定と、手ごたえを出すWindowsアプリ VVIL Wheel のダウンロード、使い方。">
+<meta property="og:title" content="ハンコンで運転する - Virtual Village（FiveMサーバー）">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://town-guide.vvil.jp/wheel">
+<link rel="canonical" href="https://town-guide.vvil.jp/wheel">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230d6350'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='white' stroke-width='2' stroke-dasharray='4 3'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="目次"><ol>
+	<li><a href="index.html">遊び方に戻る</a></li><li><a href="#need">必要なもの</a></li><li><a href="#setup">ゲーム内の設定</a></li><li><a href="#app">手ごたえを出すアプリ</a></li>
+	<li><a href="#tune">調整</a></li><li><a href="#help">困ったとき</a></li><li><a href="#remove">消すとき</a></li>
+</ol></nav>
+<main>
+<header>
+	<h1>ハンコンで運転する</h1>
+	<p class="lead">このサーバーでは、ハンドルコントローラーとペダルで車を運転できます。ゲーム内で設定するだけで使えます。</p>
+	<div class="warn">
+		<p><strong>試験版です</strong></p>
+		<p>本物のハンコンでは、まだ十分に確かめていません。動いたかどうかを、機種の名前と一緒に Discord で教えてもらえると助かります。</p>
+	</div>
+</header>
+
+<section id="need">
+	<h2>必要なもの</h2>
+	<div class="scroll"><table>
+		<thead><tr><th>やりたいこと</th><th>必要なもの</th></tr></thead>
+		<tbody>
+			<tr><td>運転する</td><td>PC につながるハンコンとペダル。アプリは要りません</td></tr>
+			<tr><td>手ごたえも出す</td><td>力を出せるハンコン、Windows 10 / 11（64bit）、メーカーの付属ソフト（Logicool なら G HUB）、下のアプリ</td></tr>
+		</tbody>
+	</table></div>
+	<p>クラッチと、手動のギア操作には対応していません。</p>
+</section>
+
+<section id="setup">
+	<h2>ゲーム内の設定</h2>
+	<p>最初の1回だけです。設定は、自分の PC に残ります。</p>
+	<ol>
+		<li>ハンコンを PC につないでから、FiveM を起動してサーバーに入ります。</li>
+		<li><kbd>T</kbd> でチャットを開き、<code>/wheel</code> と打ちます。</li>
+		<li>ハンコンのボタンをどれか1つ押し、アクセルとブレーキを1回ずつ踏んで離します。</li>
+		<li>画面の案内どおりに、ハンドルを左右いっぱいに回し、ペダルを踏みます。軸や向きは自動で見つかります。</li>
+		<li>サイドブレーキ、クラクション、後ろを見る、視点、ライト、<kbd>E</kbd> の決定を、好きなボタンに割り当てます。</li>
+		<li>「保存して閉じる」を押したら、車に乗って試します。</li>
+	</ol>
+	<p>設定したあとも、キーボードで運転できます。使わないときは、<code>/wheel</code> の「ハンコンを使わない」で止められます。</p>
+</section>
+
+<section id="app">
+	<h2>手ごたえを出すアプリ</h2>
+	<p>「VVIL Wheel」を動かすと、曲がるときの重さ、滑ったときの軽さ、段差やぶつかった衝撃が、ハンドルに伝わります。先に、上のゲーム内の設定を済ませてください。</p>
+	<p><a class="button" href="https://github.com/YabusameR/vvil_wheel/releases/download/v1.0.0/VvilWheel-1.0.0.zip">VVIL Wheel 1.0.0 をダウンロード（zip）</a></p>
+	<p>無料です。<a href="https://github.com/YabusameR/vvil_wheel">GitHub</a> で中身も公開しています。</p>
+	<ol>
+		<li>ダウンロードした zip を右クリックし、「すべて展開」を選びます。zip のまま開くと動きません。</li>
+		<li>展開したフォルダの <code>VvilWheel.exe</code> を開きます。</li>
+		<li>「Windows によって PC が保護されました」と出たら、「詳細情報」→「実行」を押します。署名のないアプリなので出る表示です。気になる人は、使わなくても運転できます。</li>
+		<li>ハンコンを選び、<strong>「力の強さ」を20〜30%に下げます。</strong></li>
+		<li>ハンドルから手を離し、「力の向きを自動で確かめる」を押します。ハンドルが少し動きます。</li>
+		<li>ゲームに入り、アプリに「ゲーム: つながっています」と出たら準備完了です。</li>
+	</ol>
+	<p>遊んでいる間は、アプリを開いたままにします。最小化してもかまいません。</p>
+	<div class="warn">
+		<p><strong>けがをしないために</strong></p>
+		<ul>
+			<li>力は弱いところから、少しずつ上げてください。</li>
+			<li>ハンドルの内側に、指や腕を入れないでください。</li>
+			<li>おかしいと思ったら、アプリを閉じてください。力が止まります。</li>
+		</ul>
+	</div>
+	<p>アプリが通信するのは、自分の PC の中で動いている、このサーバーのゲーム画面だけです。インターネットには接続しません。</p>
+</section>
+
+<section id="tune">
+	<h2>調整</h2>
+	<div class="scroll"><table>
+		<thead><tr><th>こう感じたら</th><th>場所</th><th>変えるもの</th></tr></thead>
+		<tbody>
+			<tr><td>たくさん回さないと曲がらない</td><td>/wheel</td><td>「ハンドルの敏感さ」を上げる</td></tr>
+			<tr><td>まっすぐ走りにくい</td><td>/wheel</td><td>「中央のゆるやかさ」を上げる</td></tr>
+			<tr><td>触っていないのに曲がる</td><td>/wheel</td><td>「中央の遊び」を上げる</td></tr>
+			<tr><td>少し回しただけでは反応しない</td><td>/wheel</td><td>「遊びの補正」を上げる</td></tr>
+			<tr><td>手ごたえが強い、弱い</td><td>アプリ</td><td>「力の強さ」</td></tr>
+			<tr><td>ガタガタしすぎる</td><td>アプリ</td><td>「路面の振動」を下げる</td></tr>
+			<tr><td>止まっているときに軽すぎる</td><td>アプリ</td><td>「ハンドルの重さ」を上げる</td></tr>
+		</tbody>
+	</table></div>
+</section>
+
+<section id="help">
+	<h2>困ったとき</h2>
+	<dl>
+		<div><dt>「ハンコンが見つかりません」と出る</dt><dd>ハンコンのボタンを1つ押してください。押すまで、ゲームからは見えません。それでも出なければ、つなぎ直して FiveM を起動し直します。</dd></div>
+		<div><dt>ブレーキが読めない</dt><dd>アクセルとブレーキが同じ軸になっています。付属ソフトで、ペダルを別々の軸にする設定に変えてください。</dd></div>
+		<div><dt>ハンドルが、曲がる方向へ引っ張られる</dt><dd>力の向きが逆です。アプリで「力の向きを自動で確かめる」をやり直すか、「力の向きを逆にする」を切り替えてください。</dd></div>
+		<div><dt>「ゲーム: つながっていません」のまま</dt><dd><code>/wheel</code> でハンコンを使う設定になっているか確かめ、5秒ほど待ってください。</dd></div>
+		<div><dt>アプリにハンコンが出ない</dt><dd>電源と USB を確かめ、付属ソフトを入れてから「探し直す」を押してください。力を出せないハンコンは出ません。</dd></div>
+		<div><dt>それでも直らない</dt><dd>ハンコンの機種と、アプリに出ている文、<code>%APPDATA%\VvilWheel\log.txt</code> の中身を、Discord で送ってください。</dd></div>
+	</dl>
+</section>
+
+<section id="remove">
+	<h2>消すとき</h2>
+	<p>展開したフォルダと、<code>%APPDATA%\VvilWheel</code> フォルダを削除すれば、アプリは残りません。</p>
+</section>
+
+<footer>
+	<p>Virtual Village は個人が運営する FiveM サーバーです。Rockstar Games、Take-Two Interactive とは関係ありません。</p>
+</footer>
+</main>
+</div>
+</body>
+</html>
